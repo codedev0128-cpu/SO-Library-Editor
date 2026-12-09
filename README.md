@@ -1,10 +1,10 @@
-SO Library Editor
+## SO Library Editor
 
 Android ELF Shared Library Viewer & Editor
 
 SO Library Editor is an Android application designed to inspect and modify selected parts of native ELF shared library files (".so") directly on Android devices.
 
-Features
+## Features
 
 - Open and inspect ".so" files.
 - View file information and binary data.
@@ -14,7 +14,7 @@ Features
 - Export modified files.
 - Work with native library files directly on Android.
 
-Beta Notice
+## Beta Notice
 
 SO Library Editor is currently in Beta.
 
@@ -22,7 +22,7 @@ This is an early development release. Some features may be incomplete, and not a
 
 Editing native libraries may affect their compatibility or functionality. Always keep a backup of your original files.
 
-Analysis Limitations
+## Analysis Limitations
 
 SO Library Editor can inspect available ELF metadata, symbols, binary data, and other supported structures.
 
@@ -32,7 +32,7 @@ Stripped, heavily optimized, obfuscated, or complex native libraries may not exp
 
 This application is not a full C++ source-code decompiler and cannot guarantee recovery of all original variables, structures, or source code.
 
-Architecture Support
+## Architecture Support
 
 Architecture support depends on the libraries included in each build.
 
@@ -41,17 +41,17 @@ Architecture support depends on the libraries included in each build.
 - x86
 - x86_64
 
-Disclaimer
+## Disclaimer
 
 This application is intended for educational and development purposes.
 
 Users are responsible for ensuring they have permission to inspect or modify the files they use.
 
-Current Version
+## Current Version
 
 2.8.1 Beta
 
-Development Status
+## Development Status
 
 SO Library Editor is under active development. More improvements, architecture support, and editing features are planned for future releases.
 
