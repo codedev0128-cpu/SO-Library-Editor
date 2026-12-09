@@ -22,6 +22,16 @@ This is an early development release. Some features may be incomplete, and not a
 
 Editing native libraries may affect their compatibility or functionality. Always keep a backup of your original files.
 
+Analysis Limitations
+
+SO Library Editor can inspect available ELF metadata, symbols, binary data, and other supported structures.
+
+The availability of variable names, function names, and debugging information depends on how the original library was compiled.
+
+Stripped, heavily optimized, obfuscated, or complex native libraries may not expose all their original information.
+
+This application is not a full C++ source-code decompiler and cannot guarantee recovery of all original variables, structures, or source code.
+
 Architecture Support
 
 Architecture support depends on the libraries included in each build.
