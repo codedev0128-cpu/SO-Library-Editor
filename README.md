@@ -2,6 +2,10 @@ SO Library Editor
 
 Android ELF Shared Library Viewer & Editor
 
+SO Library Editor
+
+Android ELF Shared Library Viewer & Editor
+
 SO Library Editor is an Android application designed to inspect and modify selected parts of native ELF shared library files (".so") directly on Android devices.
 
 Features
