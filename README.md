@@ -1,4 +1,4 @@
-## SO Library Editor
+# SO Library Editor
 
 Android ELF Shared Library Viewer & Editor
 
